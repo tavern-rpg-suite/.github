@@ -140,7 +140,7 @@ A SillyTavern extension that gives your group chats a background.
 A roguelike inside your character's dreams: six rabbit holes, six relics from their life and six companions from their world; the roleplay itself stays untouched.
 
 <p align="center">
-<img width="1672" height="941" alt="de156a8d-472b-4dd7-9817-989e82a1cd87" src="https://github.com/user-attachments/assets/0c323457-4654-42c4-ab72-aae16314a4c3" />
+<img width="2720" height="1530" alt="Gemini_Generated_Image_39c7dda333295b3c" src="https://github.com/user-attachments/assets/9c693b92-c239-45e4-8102-610e2e932e25" />
 </p>
 
 ### 🔍 [Character Lens](https://github.com/tavern-rpg-suite/Character-Lens)
