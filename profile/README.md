@@ -126,7 +126,7 @@ A SillyTavern extension that lets you select any part of your roleplay, fold it 
 A SillyTavern extension that adds a side messenger to your roleplay — a magical phone that links your world to theirs.
 
 <p align="center">
-<img width="1672" height="941" alt="f1c8bf6d-dd7b-47d5-9579-c8536c12d8068" src="https://github.com/user-attachments/assets/c532a5ca-a759-4379-90ca-209c358d36ed" />
+<img width="2720" height="1530" alt="Gemini_Generated_Image_5bd4aaa531685a9e" src="https://github.com/user-attachments/assets/06f58054-f1e0-4646-8281-f04e73f01fde" />
 </p>
 
 ### 🎭 [RPG Living Scene](https://github.com/tavern-rpg-suite/RPG-Living-Scene)
