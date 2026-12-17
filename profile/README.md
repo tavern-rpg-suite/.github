@@ -147,7 +147,7 @@ A roguelike inside your character's dreams: six rabbit holes, six relics from th
 Turns a character card into a performance guide, so cold characters stop sounding identical.
 
 <p align="center">
-<img width="1671" height="941" alt="a1a13f98-47fa-4719-bcf6-b8010b748ece" src="https://github.com/user-attachments/assets/7925cfc6-6eef-4a8c-9f6a-0738b7e244f4" />
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e22bfd7e8353a1fc" src="https://github.com/user-attachments/assets/3303882b-335f-426e-837d-c543dacf0186" />
 </p>
 
 ### 👑 [Tavern Suite Menu](https://github.com/tavern-rpg-suite/Tavern-Suite-Menu)
