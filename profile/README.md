@@ -133,7 +133,7 @@ A SillyTavern extension that adds a side messenger to your roleplay — a magica
 A SillyTavern extension that gives your group chats a background.
 
 <p align="center">
-<img width="1849" height="851" alt="d457aa37-1146-41e4-beb8-10a8d4c799e7" src="https://github.com/user-attachments/assets/461287ff-affe-4dce-a490-50e0885e7c52" />
+<img width="2989" height="1376" alt="Gemini_Generated_Image_a78c1e554b6cc0eb" src="https://github.com/user-attachments/assets/e490146c-9b78-4419-9a31-b3e289a86d38" />
 </p>
 
 ### 🐇 [RPG Dungeons — The Rabbit Hole](https://github.com/tavern-rpg-suite/RPG-Dungeons)
