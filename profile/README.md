@@ -105,7 +105,7 @@ Create vendors and workshops (blacksmith, tailor, apothecary…), buy & sell for
 A scene card at the top of each character message — date & weather, time, location and the NPCs present — analysed by a **secondary model** and optionally injected into the main one.
 
 <p align="center">
-<img width="1672" height="941" alt="0cdd09ca-e799-4a05-bb40-695a7211c79a (1)" src="https://github.com/user-attachments/assets/cb31d7a8-bc83-4985-b82d-c03b8a8157f1" />
+<img width="2720" height="1530" alt="Gemini_Generated_Image_7363b770f9c49249 (2)" src="https://github.com/user-attachments/assets/99945445-e8c1-44d6-adb6-5e484034e20d" />
 </p>
 
 ### 🪶 [RPG Diary](https://github.com/tavern-rpg-suite/RPG-Diary)
